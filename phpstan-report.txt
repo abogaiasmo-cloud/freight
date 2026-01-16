@@ -1,0 +1,152 @@
+ ------ ---------------------------------------------------------------------------------------------------------------------------------------- 
+  [32mLine[39m   [32mHttp\Controllers\AccountController.php[39m                                                                                                  
+ ------ ---------------------------------------------------------------------------------------------------------------------------------------- 
+  :30    Parameter $request of method App\Http\Controllers\AccountController::store() has invalid type App\Http\Requests\StoreAccountRequest.    
+         🪪  class.notFound                                                                                                                      
+  :54    Parameter $request of method App\Http\Controllers\AccountController::update() has invalid type App\Http\Requests\UpdateAccountRequest.  
+         🪪  class.notFound                                                                                                                      
+ ------ ---------------------------------------------------------------------------------------------------------------------------------------- 
+
+ ------ ------------------------------------------------------------------------------------------------------------------------------------ 
+  [32mLine[39m   [32mHttp\Controllers\AgentController.php[39m                                                                                                
+ ------ ------------------------------------------------------------------------------------------------------------------------------------ 
+  :14    Call to static method render() on an unknown class App\Http\Controllers\Inertia.                                                    
+         🪪  class.notFound                                                                                                                  
+         💡  Learn more at https://phpstan.org/user-guide/discovering-symbols                                                                
+  :18    Call to static method render() on an unknown class App\Http\Controllers\Inertia.                                                    
+         🪪  class.notFound                                                                                                                  
+         💡  Learn more at https://phpstan.org/user-guide/discovering-symbols                                                                
+  :20    Parameter $request of method App\Http\Controllers\AgentController::store() has invalid type App\Http\Requests\StoreAgentRequest.    
+         🪪  class.notFound                                                                                                                  
+  :22    Call to method validated() on an unknown class App\Http\Requests\StoreAgentRequest.                                                 
+         🪪  class.notFound                                                                                                                  
+         💡  Learn more at https://phpstan.org/user-guide/discovering-symbols                                                                
+  :27    Call to static method render() on an unknown class App\Http\Controllers\Inertia.                                                    
+         🪪  class.notFound                                                                                                                  
+         💡  Learn more at https://phpstan.org/user-guide/discovering-symbols                                                                
+  :31    Call to static method render() on an unknown class App\Http\Controllers\Inertia.                                                    
+         🪪  class.notFound                                                                                                                  
+         💡  Learn more at https://phpstan.org/user-guide/discovering-symbols                                                                
+  :33    Parameter $request of method App\Http\Controllers\AgentController::update() has invalid type App\Http\Requests\UpdateAgentRequest.  
+         🪪  class.notFound                                                                                                                  
+  :35    Call to method validated() on an unknown class App\Http\Requests\UpdateAgentRequest.                                                
+         🪪  class.notFound                                                                                                                  
+         💡  Learn more at https://phpstan.org/user-guide/discovering-symbols                                                                
+ ------ ------------------------------------------------------------------------------------------------------------------------------------ 
+
+ ------ ------------------------------------------------------------------------------------------------------------------------------------------ 
+  [32mLine[39m   [32mHttp\Controllers\CurrencyController.php[39m                                                                                                   
+ ------ ------------------------------------------------------------------------------------------------------------------------------------------ 
+  :30    Parameter $request of method App\Http\Controllers\CurrencyController::store() has invalid type App\Http\Requests\StoreCurrencyRequest.    
+         🪪  class.notFound                                                                                                                        
+  :54    Parameter $request of method App\Http\Controllers\CurrencyController::update() has invalid type App\Http\Requests\UpdateCurrencyRequest.  
+         🪪  class.notFound                                                                                                                        
+ ------ ------------------------------------------------------------------------------------------------------------------------------------------ 
+
+ ------ --------------------------------------------------------------------------------------- 
+  [32mLine[39m   [32mHttp\Controllers\CustomerController.php[39m                                                
+ ------ --------------------------------------------------------------------------------------- 
+  :64    Access to an undefined property App\Http\Controllers\CustomerController::$customer.    
+         🪪  property.notFound                                                                  
+         💡  Learn more: [36mhttps://phpstan.org/blog/solving-phpstan-access-to-undefined-property[39m  
+ ------ --------------------------------------------------------------------------------------- 
+
+ ------ ---------------------------------------------------------------------------------------------------------------------------------- 
+  [32mLine[39m   [32mHttp\Controllers\LineController.php[39m                                                                                               
+ ------ ---------------------------------------------------------------------------------------------------------------------------------- 
+  :30    Parameter $request of method App\Http\Controllers\LineController::store() has invalid type App\Http\Requests\StoreLineRequest.    
+         🪪  class.notFound                                                                                                                
+  :54    Parameter $request of method App\Http\Controllers\LineController::update() has invalid type App\Http\Requests\UpdateLineRequest.  
+         🪪  class.notFound                                                                                                                
+ ------ ---------------------------------------------------------------------------------------------------------------------------------- 
+
+ ------ ---------------------------------------------------------------- 
+  [32mLine[39m   [32mHttp\Controllers\ShipmentController.php[39m                         
+ ------ ---------------------------------------------------------------- 
+  :20    Relation 'agent' is not found in App\Models\Shipment model.     
+         🪪  larastan.relationExistence                                  
+  :20    Relation 'customer' is not found in App\Models\Shipment model.  
+         🪪  larastan.relationExistence                                  
+  :20    Relation 'line' is not found in App\Models\Shipment model.      
+         🪪  larastan.relationExistence                                  
+  :20    Relation 'pod' is not found in App\Models\Shipment model.       
+         🪪  larastan.relationExistence                                  
+  :20    Relation 'pol' is not found in App\Models\Shipment model.       
+         🪪  larastan.relationExistence                                  
+  :20    Relation 'pot' is not found in App\Models\Shipment model.       
+         🪪  larastan.relationExistence                                  
+  :20    Relation 'supplier' is not found in App\Models\Shipment model.  
+         🪪  larastan.relationExistence                                  
+  :20    Relation 'vessel' is not found in App\Models\Shipment model.    
+         🪪  larastan.relationExistence                                  
+ ------ ---------------------------------------------------------------- 
+
+ ------ ---------------------------------------------------------------------------------------------------------------------------------------- 
+  [32mLine[39m   [32mHttp\Controllers\ShipperController.php[39m                                                                                                  
+ ------ ---------------------------------------------------------------------------------------------------------------------------------------- 
+  :30    Parameter $request of method App\Http\Controllers\ShipperController::store() has invalid type App\Http\Requests\StoreShipperRequest.    
+         🪪  class.notFound                                                                                                                      
+  :54    Parameter $request of method App\Http\Controllers\ShipperController::update() has invalid type App\Http\Requests\UpdateShipperRequest.  
+         🪪  class.notFound                                                                                                                      
+ ------ ---------------------------------------------------------------------------------------------------------------------------------------- 
+
+ ------ --------------------------------------------------------------------------------------- 
+  [32mLine[39m   [32mHttp\Controllers\SupplierController.php[39m                                                
+ ------ --------------------------------------------------------------------------------------- 
+  :65    Access to an undefined property App\Http\Controllers\SupplierController::$supplier.    
+         🪪  property.notFound                                                                  
+         💡  Learn more: [36mhttps://phpstan.org/blog/solving-phpstan-access-to-undefined-property[39m  
+ ------ --------------------------------------------------------------------------------------- 
+
+ ------ -------------------------------------------------------------------------------------------------------------------------------------- 
+  [32mLine[39m   [32mHttp\Controllers\VesselController.php[39m                                                                                                 
+ ------ -------------------------------------------------------------------------------------------------------------------------------------- 
+  :30    Parameter $request of method App\Http\Controllers\VesselController::store() has invalid type App\Http\Requests\StoreVesselRequest.    
+         🪪  class.notFound                                                                                                                    
+  :54    Parameter $request of method App\Http\Controllers\VesselController::update() has invalid type App\Http\Requests\UpdateVesselRequest.  
+         🪪  class.notFound                                                                                                                    
+ ------ -------------------------------------------------------------------------------------------------------------------------------------- 
+
+ ------ ---------------------------------------------------------------------------------------------------------------------------------------------- 
+  [32mLine[39m   [32mModels\Account.php[39m                                                                                                                            
+ ------ ---------------------------------------------------------------------------------------------------------------------------------------------- 
+  :11    PHPDoc tag @use has invalid type Database\Factories\AccountsFactory.                                                                          
+         🪪  class.notFound                                                                                                                            
+  :11    Type Database\Factories\AccountsFactory in generic type Illuminate\Database\Eloquent\Factories\HasFactory<Database\Factories\AccountsFactory  
+         > in PHPDoc tag @use is not subtype of template type TFactory of Illuminate\Database\Eloquent\Factories\Factory of trait Illuminate\Database  
+         \Eloquent\Factories\HasFactory.                                                                                                               
+         🪪  generics.notSubtype                                                                                                                       
+ ------ ---------------------------------------------------------------------------------------------------------------------------------------------- 
+
+ ------ ---------------------------------------------------------------------------------------------------------------------------------------------- 
+  [32mLine[39m   [32mModels\Agent.php[39m                                                                                                                              
+ ------ ---------------------------------------------------------------------------------------------------------------------------------------------- 
+  :11    PHPDoc tag @use has invalid type Database\Factories\AgentsFactory.                                                                            
+         🪪  class.notFound                                                                                                                            
+  :11    Type Database\Factories\AgentsFactory in generic type Illuminate\Database\Eloquent\Factories\HasFactory<Database\Factories\AgentsFactory> in  
+          PHPDoc tag @use is not subtype of template type TFactory of Illuminate\Database\Eloquent\Factories\Factory of trait                          
+         Illuminate\Database\Eloquent\Factories\HasFactory.                                                                                            
+         🪪  generics.notSubtype                                                                                                                       
+ ------ ---------------------------------------------------------------------------------------------------------------------------------------------- 
+
+ ------ ---------------------------------------------------------------------------------------------------------------------------------------------- 
+  [32mLine[39m   [32mModels\Currency.php[39m                                                                                                                           
+ ------ ---------------------------------------------------------------------------------------------------------------------------------------------- 
+  :11    PHPDoc tag @use has invalid type Database\Factory\CurrencyFactory.                                                                            
+         🪪  class.notFound                                                                                                                            
+  :11    Type Database\Factory\CurrencyFactory in generic type Illuminate\Database\Eloquent\Factories\HasFactory<Database\Factory\CurrencyFactory> in  
+          PHPDoc tag @use is not subtype of template type TFactory of Illuminate\Database\Eloquent\Factories\Factory of trait                          
+         Illuminate\Database\Eloquent\Factories\HasFactory.                                                                                            
+         🪪  generics.notSubtype                                                                                                                       
+ ------ ---------------------------------------------------------------------------------------------------------------------------------------------- 
+
+ -- ----------------------------------------------------------------------------------------------------------------------------------- 
+     [32mError[39m                                                                                                                              
+ -- ----------------------------------------------------------------------------------------------------------------------------------- 
+     Ignored error pattern #Call to an undefined method Illuminate\\Database\\Eloquent\\Builder::# was not matched in reported errors.  
+ -- ----------------------------------------------------------------------------------------------------------------------------------- 
+
+[37;41m                                                                                                                        [39;49m
+[37;41m [ERROR] Found 35 errors                                                                                                [39;49m
+[37;41m                                                                                                                        [39;49m
+
